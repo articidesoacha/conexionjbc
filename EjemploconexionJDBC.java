@@ -22,6 +22,17 @@ public class EjemploconexionJDBC {
             statement.executeUpdate(insertar);
             System.out.println("Registro insertado");
 
+           
+           // SEGUNDO INSERT
+            String insertar2 = "INSERT INTO usuario(username, userpassword) "
+        + "VALUES('Angelica', '12345')";
+
+        statement.executeUpdate(insertar2);
+
+            System.out.println("Segundo registro insertado");
+
+
+            
             // CONSULTAR
             ResultSet rs = statement.executeQuery("SELECT * FROM usuario");
 
